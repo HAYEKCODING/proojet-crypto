@@ -1,0 +1,28 @@
+Plan de modifications pour IPOTE-TRILLION :
+
+1. Suppression de la partie paiement (backend et frontend)
+2. Mise à jour du nom du site
+3. Ajout des informations de contact
+4. Ajout des images sur la page d'accueil
+
+---
+
+Suppression paiement backend :
+- backend/src/main/java/com/cryptoelearning/controller/PaymentController.java
+- backend/src/main/java/com/cryptoelearning/entity/Payment.java
+- backend/src/main/java/com/cryptoelearning/repository/PaymentRepository.java
+- Table payments dans V1__init_schema.sql
+
+Suppression paiement frontend :
+- Suppression stripePublicKey dans environment.ts et environment.prod.ts
+- Suppression paymentIntent dans api.service.ts
+- Suppression du sujet paiement dans contact.component.ts
+
+Mise à jour du nom du site :
+- Navbar, Footer, Home
+
+Ajout contact :
+- Footer ou Home
+
+Ajout images :
+- Home

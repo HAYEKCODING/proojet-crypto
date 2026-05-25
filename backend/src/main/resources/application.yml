@@ -1,0 +1,90 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: crypto-elearning-backend
+
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/crypto_elearning}
+    username: ${DATABASE_USERNAME:postgres}
+    password: ${DATABASE_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        default_schema: public
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 2GB
+      max-request-size: 2GB
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+# JWT
+app:
+  jwt:
+    secret: ${JWT_SECRET:votre-secret-jwt-tres-long-et-securise-minimum-256-bits-pour-hs256}
+    expiration: 86400000        # 24h en ms
+    refresh-expiration: 604800000 # 7 jours en ms
+
+  # Cloudflare R2 / AWS S3
+  storage:
+    provider: ${STORAGE_PROVIDER:r2}       # r2 ou s3
+    endpoint: ${R2_ENDPOINT:https://ACCOUNT_ID.r2.cloudflarestorage.com}
+    access-key: ${R2_ACCESS_KEY:}
+    secret-key: ${R2_SECRET_KEY:}
+    bucket-name: ${R2_BUCKET_NAME:crypto-elearning}
+    region: ${R2_REGION:auto}
+    signed-url-expiration: 1800            # 30 minutes en secondes
+    allowed-video-types: video/mp4,video/webm
+    allowed-doc-types: application/pdf
+    allowed-image-types: image/jpeg,image/png,image/webp
+    max-video-size: 2147483648             # 2 GB
+    max-doc-size: 52428800                 # 50 MB
+    max-image-size: 10485760               # 10 MB
+
+  # CORS
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:4200,http://localhost:4201}
+
+  # Pagination
+  pagination:
+    default-page-size: 12
+
+logging:
+  level:
+    com.cryptoelearning: INFO
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
+
+  # Compte admin par défaut (premier démarrage)
+  admin:
+    email: ${ADMIN_EMAIL:admin@cryptoelearning.com}
+    password: ${ADMIN_PASSWORD:Admin1234!}
+    first-name: ${ADMIN_FIRST_NAME:Admin}
+    last-name: ${ADMIN_LAST_NAME:Formateur}

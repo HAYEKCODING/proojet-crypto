@@ -1,0 +1,324 @@
+
+> crypto-elearning-frontend@1.0.0 start
+> ng serve --port 4201 --host 0.0.0.0
+
+[1m[33m
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    [39m[22m
+[33m>[39m Building...
+[32m√[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                  [2m | [22m [36m90.20 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                       [2m | [22m [36m31.26 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                     [2m | [22m  [36m9.25 kB[39m[2m | [22m
+[32mchunk-7UYOP7DI.js[39m  [2m | [22m[2m-[22m                          [2m | [22m  [36m2.87 kB[39m[2m | [22m
+[32mchunk-VUJOFXKG.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m938 bytes[39m[2m | [22m
+[32mchunk-TGO27AVC.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m233 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m              [2m | [22m[1m134.75 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mchunk-A3HHGE5J.js[39m  [2m | [22m[2mcourse-form-component[22m      [2m | [22m [36m39.38 kB[39m[2m | [22m
+[32mchunk-TYAXIRWZ.js[39m  [2m | [22m[2mcourse-detail-component[22m    [2m | [22m [36m28.42 kB[39m[2m | [22m
+[32mchunk-JLMBBPH3.js[39m  [2m | [22m[2mupload-manager-component[22m   [2m | [22m [36m25.38 kB[39m[2m | [22m
+[32mchunk-5LHODMXA.js[39m  [2m | [22m[2mstudent-dashboard-component[22m[2m | [22m [36m23.00 kB[39m[2m | [22m
+[32mchunk-2UK6JO4G.js[39m  [2m | [22m[2mhome-component[22m             [2m | [22m [36m21.74 kB[39m[2m | [22m
+[32mchunk-5IPFW6D5.js[39m  [2m | [22m[2madmin-dashboard-component[22m  [2m | [22m [36m21.32 kB[39m[2m | [22m
+[32mchunk-CTRJADVQ.js[39m  [2m | [22m[2mregister-component[22m         [2m | [22m [36m19.36 kB[39m[2m | [22m
+[32mchunk-VW43SUXW.js[39m  [2m | [22m[2mcontact-component[22m          [2m | [22m [36m18.67 kB[39m[2m | [22m
+[32mchunk-NJM24NEK.js[39m  [2m | [22m[2mlesson-view-component[22m      [2m | [22m [36m16.78 kB[39m[2m | [22m
+[32mchunk-WTP74FD6.js[39m  [2m | [22m[2mprofile-component[22m          [2m | [22m [36m14.73 kB[39m[2m | [22m
+[32mchunk-Q6XAW75J.js[39m  [2m | [22m[2mcourse-list-component[22m      [2m | [22m [36m12.38 kB[39m[2m | [22m
+[32mchunk-LTGWMXAN.js[39m  [2m | [22m[2mlogin-component[22m            [2m | [22m [36m12.33 kB[39m[2m | [22m
+[32mchunk-RXJV5VZL.js[39m  [2m | [22m[2mmy-courses-component[22m       [2m | [22m [36m11.80 kB[39m[2m | [22m
+[32mchunk-QH5NFMUU.js[39m  [2m | [22m[2muser-list-component[22m        [2m | [22m [36m11.40 kB[39m[2m | [22m
+[32mchunk-3N576QN6.js[39m  [2m | [22m[2m-[22m                          [2m | [22m [36m10.34 kB[39m[2m | [22m
+[2m...and 1 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [1369.051 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+Re-optimizing dependencies because vite config has changed
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4201[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.71.1:[1m4201[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.91.1:[1m4201[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.7:[1m4201[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                       [2m | [22m [36m31.26 kB[39m[2m | [22m
+[32mchunk-MJEZEGBD.js[39m  [2m | [22m[2m-[22m                          [2m | [22m  [36m2.87 kB[39m[2m | [22m
+[32mchunk-USVYNGDJ.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m187 bytes[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mchunk-QZEGGAXY.js[39m  [2m | [22m[2mcourse-form-component[22m      [2m | [22m [36m39.38 kB[39m[2m | [22m
+[32mchunk-XUH7M76A.js[39m  [2m | [22m[2mcourse-detail-component[22m    [2m | [22m [36m28.42 kB[39m[2m | [22m
+[32mchunk-WBQZ34FG.js[39m  [2m | [22m[2mupload-manager-component[22m   [2m | [22m [36m25.38 kB[39m[2m | [22m
+[32mchunk-A4X3FV54.js[39m  [2m | [22m[2mstudent-dashboard-component[22m[2m | [22m [36m23.00 kB[39m[2m | [22m
+[32mchunk-S2BCZXQJ.js[39m  [2m | [22m[2mhome-component[22m             [2m | [22m [36m21.74 kB[39m[2m | [22m
+[32mchunk-CR4KILGO.js[39m  [2m | [22m[2madmin-dashboard-component[22m  [2m | [22m [36m21.32 kB[39m[2m | [22m
+[32mchunk-Z3PIP5DV.js[39m  [2m | [22m[2mregister-component[22m         [2m | [22m [36m19.36 kB[39m[2m | [22m
+[32mchunk-O4NS6MW2.js[39m  [2m | [22m[2mlesson-view-component[22m      [2m | [22m [36m16.78 kB[39m[2m | [22m
+[32mchunk-ONKQKZIE.js[39m  [2m | [22m[2mprofile-component[22m          [2m | [22m [36m14.73 kB[39m[2m | [22m
+[32mchunk-3SJJNNY2.js[39m  [2m | [22m[2mcourse-list-component[22m      [2m | [22m [36m12.38 kB[39m[2m | [22m
+[32mchunk-EQWICYPI.js[39m  [2m | [22m[2mlogin-component[22m            [2m | [22m [36m12.33 kB[39m[2m | [22m
+[32mchunk-YZRGSA2L.js[39m  [2m | [22m[2mmy-courses-component[22m       [2m | [22m [36m11.80 kB[39m[2m | [22m
+[32mchunk-HESHVZJ2.js[39m  [2m | [22m[2muser-list-component[22m        [2m | [22m [36m11.40 kB[39m[2m | [22m
+[32mchunk-GOE4QK7I.js[39m  [2m | [22m[2m-[22m                          [2m | [22m  [36m4.60 kB[39m[2m | [22m
+
+Application bundle generation complete. [75.392 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [4.095 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [54.691 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [5.445 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [9.785 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [4.892 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [2.652 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [6.004 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [4.026 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [4.160 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/shared/components/footer/footer.component.ts:24:87:
+[37m      24 │ ...o:cryptomonnaie7893@gmail.com">cryptomonnaie7893[32m@gmail[37m.com</a></p>
+         ╵                                                    [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                  [2m | [22m [36m90.20 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                       [2m | [22m [36m28.85 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                     [2m | [22m  [36m9.25 kB[39m[2m | [22m
+[32mchunk-MJEZEGBD.js[39m  [2m | [22m[2m-[22m                          [2m | [22m  [36m2.87 kB[39m[2m | [22m
+[32mchunk-VUJOFXKG.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m938 bytes[39m[2m | [22m
+[32mchunk-USVYNGDJ.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m187 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m              [2m | [22m[1m132.29 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mchunk-X2LG3EYG.js[39m  [2m | [22m[2mcourse-form-component[22m      [2m | [22m [36m39.38 kB[39m[2m | [22m
+[32mchunk-TYTNFTUR.js[39m  [2m | [22m[2mcourse-detail-component[22m    [2m | [22m [36m28.42 kB[39m[2m | [22m
+[32mchunk-XL2DAEM5.js[39m  [2m | [22m[2mupload-manager-component[22m   [2m | [22m [36m25.38 kB[39m[2m | [22m
+[32mchunk-HIR47OZG.js[39m  [2m | [22m[2mhome-component[22m             [2m | [22m [36m25.09 kB[39m[2m | [22m
+[32mchunk-Q43FPB4N.js[39m  [2m | [22m[2mstudent-dashboard-component[22m[2m | [22m [36m23.00 kB[39m[2m | [22m
+[32mchunk-OQDARCEG.js[39m  [2m | [22m[2madmin-dashboard-component[22m  [2m | [22m [36m21.32 kB[39m[2m | [22m
+[32mchunk-P52FPUCS.js[39m  [2m | [22m[2mregister-component[22m         [2m | [22m [36m19.37 kB[39m[2m | [22m
+[32mchunk-WI5CY2XT.js[39m  [2m | [22m[2mcontact-component[22m          [2m | [22m [36m18.51 kB[39m[2m | [22m
+[32mchunk-YDR3HU6Y.js[39m  [2m | [22m[2mlesson-view-component[22m      [2m | [22m [36m16.78 kB[39m[2m | [22m
+[32mchunk-ONKQKZIE.js[39m  [2m | [22m[2mprofile-component[22m          [2m | [22m [36m14.73 kB[39m[2m | [22m
+[32mchunk-XXFQIJHH.js[39m  [2m | [22m[2mcourse-list-component[22m      [2m | [22m [36m12.38 kB[39m[2m | [22m
+[32mchunk-EQWICYPI.js[39m  [2m | [22m[2mlogin-component[22m            [2m | [22m [36m12.33 kB[39m[2m | [22m
+[32mchunk-OWTOJOSD.js[39m  [2m | [22m[2mmy-courses-component[22m       [2m | [22m [36m11.80 kB[39m[2m | [22m
+[32mchunk-4Y7FYU5V.js[39m  [2m | [22m[2muser-list-component[22m        [2m | [22m [36m11.40 kB[39m[2m | [22m
+[32mchunk-3N576QN6.js[39m  [2m | [22m[2m-[22m                          [2m | [22m [36m10.34 kB[39m[2m | [22m
+[2m...and 1 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [9.198 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m[36m28.85 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-BZ4ANUUU.js[39m  [2m | [22m[2mlogin-component[22m[2m | [22m[36m12.34 kB[39m[2m | [22m
+
+Application bundle generation complete. [4.202 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [4.722 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/public/contact/contact.component.ts:29:39:
+[37m      29 │                 <span>cryptomonnaie7893[32m@gmail[37m.com</span>
+         ╵                                        [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [14.468 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/public/contact/contact.component.ts:29:39:
+[37m      29 │                 <span>cryptomonnaie7893[32m@gmail[37m.com</span>
+         ╵                                        [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [6.780 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/public/contact/contact.component.ts:29:39:
+[37m      29 │                 <span>cryptomonnaie7893[32m@gmail[37m.com</span>
+         ╵                                        [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [3.669 seconds]
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "gmail". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/public/contact/contact.component.ts:29:39:
+[37m      29 │                 <span>cryptomonnaie7893[32m@gmail[37m.com</span>
+         ╵                                        [32m~~~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m                  [2m | [22m [36m90.20 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                       [2m | [22m [36m32.16 kB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                     [2m | [22m  [36m9.25 kB[39m[2m | [22m
+[32mchunk-MJEZEGBD.js[39m  [2m | [22m[2m-[22m                          [2m | [22m  [36m2.87 kB[39m[2m | [22m
+[32mchunk-VUJOFXKG.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m938 bytes[39m[2m | [22m
+[32mchunk-USVYNGDJ.js[39m  [2m | [22m[2m-[22m                          [2m | [22m[36m187 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m              [2m | [22m[1m135.60 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                      [2m | [22m [1mRaw size[22m
+[32mchunk-X2LG3EYG.js[39m  [2m | [22m[2mcourse-form-component[22m      [2m | [22m [36m39.38 kB[39m[2m | [22m
+[32mchunk-TYTNFTUR.js[39m  [2m | [22m[2mcourse-detail-component[22m    [2m | [22m [36m28.42 kB[39m[2m | [22m
+[32mchunk-XL2DAEM5.js[39m  [2m | [22m[2mupload-manager-component[22m   [2m | [22m [36m25.38 kB[39m[2m | [22m
+[32mchunk-HIR47OZG.js[39m  [2m | [22m[2mhome-component[22m             [2m | [22m [36m25.09 kB[39m[2m | [22m
+[32mchunk-Q43FPB4N.js[39m  [2m | [22m[2mstudent-dashboard-component[22m[2m | [22m [36m23.00 kB[39m[2m | [22m
+[32mchunk-OQDARCEG.js[39m  [2m | [22m[2madmin-dashboard-component[22m  [2m | [22m [36m21.32 kB[39m[2m | [22m
+[32mchunk-P52FPUCS.js[39m  [2m | [22m[2mregister-component[22m         [2m | [22m [36m19.37 kB[39m[2m | [22m
+[32mchunk-ASRWCIXD.js[39m  [2m | [22m[2mcontact-component[22m          [2m | [22m [36m18.52 kB[39m[2m | [22m
+[32mchunk-YDR3HU6Y.js[39m  [2m | [22m[2mlesson-view-component[22m      [2m | [22m [36m16.78 kB[39m[2m | [22m
+[32mchunk-ONKQKZIE.js[39m  [2m | [22m[2mprofile-component[22m          [2m | [22m [36m14.73 kB[39m[2m | [22m
+[32mchunk-XXFQIJHH.js[39m  [2m | [22m[2mcourse-list-component[22m      [2m | [22m [36m12.38 kB[39m[2m | [22m
+[32mchunk-BZ4ANUUU.js[39m  [2m | [22m[2mlogin-component[22m            [2m | [22m [36m12.34 kB[39m[2m | [22m
+[32mchunk-OWTOJOSD.js[39m  [2m | [22m[2mmy-courses-component[22m       [2m | [22m [36m11.80 kB[39m[2m | [22m
+[32mchunk-4Y7FYU5V.js[39m  [2m | [22m[2muser-list-component[22m        [2m | [22m [36m11.40 kB[39m[2m | [22m
+[32mchunk-3N576QN6.js[39m  [2m | [22m[2m-[22m                          [2m | [22m [36m10.34 kB[39m[2m | [22m
+[2m...and 1 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [5.678 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+
+No output file changes.
+
+Application bundle generation complete. [6.496 seconds]
+
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m         [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m          [2m | [22m[36m32.16 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m         [2m | [22m[1mRaw size[22m
+[32mchunk-YIAWXJQQ.js[39m  [2m | [22m[2mhome-component[22m[2m | [22m[36m25.10 kB[39m[2m | [22m
+
+Application bundle generation complete. [283.753 seconds]
+
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+
+No output file changes.
+
+Application bundle generation complete. [49.324 seconds]
+
